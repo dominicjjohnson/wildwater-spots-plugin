@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wildwater/spot-map",
+	"title": "Water spots map",
+	"category": "widgets",
+	"icon": "location-alt",
+	"description": "Map and list of water spots with their latest quality rating. Show all spots, those within a distance of a place, or one county. Visitors can search by town or postcode.",
+	"keywords": [ "map", "water quality", "swimming", "beach" ],
+	"textdomain": "wildwater-spots",
+	"attributes": {
+		"scope": { "type": "string", "enum": [ "all", "radius", "county", "current" ], "default": "all" },
+		"locationLabel": { "type": "string", "default": "" },
+		"lat": { "type": "number" },
+		"lon": { "type": "number" },
+		"radius": { "type": "number", "default": 25 },
+		"county": { "type": "string", "default": "" },
+		"showList": { "type": "boolean", "default": true },
+		"showSearch": { "type": "boolean", "default": true },
+		"height": { "type": "number", "default": 460 }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./editor.js",
+	"editorStyle": "file:./editor.css",
+	"style": "wws-spots",
+	"viewScript": "wws-view",
+	"render": "file:./render.php"
+}

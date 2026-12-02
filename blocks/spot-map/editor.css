@@ -1,0 +1,20 @@
+/* In the editor the map itself isn't drawn; show a placeholder in its place. */
+.editor-styles-wrapper .wws-map-block .wws-map {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: repeating-linear-gradient(45deg, #eef4f9, #eef4f9 10px, #e3edf5 10px, #e3edf5 20px);
+}
+.editor-styles-wrapper .wws-map-block .wws-map::after {
+	content: "Map appears on the published page";
+	font: 600 13px/1.4 system-ui, sans-serif;
+	color: #4b6a88;
+}
+.editor-styles-wrapper .wws-map-block .wws-toolbar[hidden] {
+	display: flex;
+	opacity: 0.6;
+	pointer-events: none;
+}
+.editor-styles-wrapper .wws-map-block a {
+	pointer-events: none;
+}

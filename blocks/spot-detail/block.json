@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wildwater/spot-detail",
+	"title": "Water spot details",
+	"category": "widgets",
+	"icon": "location",
+	"description": "The full water spot page: latest readings, map, location notes, pollution sources, nearby spots and product links. Used in the single water spot template.",
+	"textdomain": "wildwater-spots",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"inserter": true,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./editor.js",
+	"style": "wws-spots",
+	"viewScript": "wws-view",
+	"render": "file:./render.php"
+}
